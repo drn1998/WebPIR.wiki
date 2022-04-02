@@ -2,7 +2,7 @@ String Marquees:
 
 * String marquee (not table) should have some indicator for an explicitly empty field instead of just multiple commas following each other
 * Some separator other than comma might be more appropriate for string marquees
-* String marquees should have the format (the "header" in a table) permanently visible, e.g. above the marquee.
+* **[DONE]** String marquees should have the format (the "header" in a table) permanently visible, e.g. above the marquee.
 
 
 Table Marquees:
