@@ -15,6 +15,7 @@ PIR Codes:
 * Verify that Eszett character ẞ is processed correctly
 * Allow different encoding "checkerboards" for different languages (the currently only one is adapted for German language)
 * Manage the encoding table via a config file
+* Profile (and perhaps optimize) the calculation of PIR, as this function might be run 100.000s of times and PHPs execution time is limited
 
 In general:
 
