@@ -17,11 +17,20 @@ PIR Codes:
 * Manage the encoding table via a config file
 * Profile (and perhaps optimize) the calculation of PIR, as this function might be run 100.000s of times and PHPs execution time is limited
 
+
+Validation:
+
+* Perform simple check if the SPARQL request is probably ! correct (nothing fancy, and false-positive is worse than false-negative in this case)
+* Handle error codes from the SPARQL endpoint and forward the report what error occured
+
+
 In general:
 
 * The (semantically wrong, but HTML5-compliant) CSS text-scrolling should also be supported if the user explicitly asks for it
 * Add support for PDF, preformatted text and TTS audio files
+* Is GIF a necessary additional output format (for legacy devices or very simple browsers)?
 * Implement a cache for requests of the same script performed less than 30 min ago
 * Add OpenStreetMap as another source for PIR-relevant csv data
 * Allow uploading arbitrary csv files to watch (or print, listen)
 * Allow showing (instead of filtering by) PIR code of first column (for example, to refer to that code in further requests)
+* Add support for image files that are displayed like a slide show
