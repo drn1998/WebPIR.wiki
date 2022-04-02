@@ -34,3 +34,4 @@ In general:
 * Allow uploading arbitrary csv files to watch (or print, listen)
 * Allow showing (instead of filtering by) PIR code of first column (for example, to refer to that code in further requests)
 * Add support for image files that are displayed like a slide show
+* Check if the config file for the User-agent is set
