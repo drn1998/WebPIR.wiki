@@ -16,6 +16,7 @@ PIR Codes:
 * Allow different encoding "checkerboards" for different languages (the currently only one is adapted for German language)
 * Manage the encoding table via a config file
 * Profile (and perhaps optimize) the calculation of PIR, as this function might be run 100.000s of times and PHPs execution time is limited
+* Implement phonetic algorithms (with PIR codes on top) to allow searching without known spelling
 
 
 Validation:
