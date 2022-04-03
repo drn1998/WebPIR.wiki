@@ -3,7 +3,7 @@ There are some things to consider when writing SPARQL queries that are meant to 
 ## Use OPTIONAL
 If you are requesting a table of, for example, all mathematicians with date of birth and date of death, this will exclude all living mathematicians. Maybe you are looking for a deceased mathematician, but you should still question if there is a reason to make that obvious (you try to provide as little information as necessary!)
 
-The OPTIONAL keywords indicated that a field shall be kept empty if no data is available (instead of leaving out the entire record).
+The OPTIONAL keywords indicates that a field shall be kept empty if no data is available (instead of leaving out the entire record).
 
 
 This request will only return mathematicians with an existing (and therefore known!) date of birth and death:
