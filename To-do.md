@@ -4,6 +4,7 @@ String Marquees:
 * Some separator other than comma might be more appropriate for string marquees
 * **[DONE]** String marquees should have the format (the "header" in a table) permanently visible, e.g. above the marquee.
 * **[DONE]** All spaces and hyphens of a single field are non-breaking. Breaks can only occur between two entries.
+* The title line is wrong if a PIR code filter is applied
 
 
 Table Marquees:
@@ -32,7 +33,7 @@ In general:
 * Add support for PDF, preformatted text and TTS audio files [**UPDATE** PDF support _kinda_ exists: Select Static HTML Page and create a PDF with a web browser supporting this feature]
 * Is GIF a necessary additional output format (for legacy devices or very simple browsers)?
 * Implement a cache for requests of the same script performed less than 30 min ago
-* Add OpenStreetMap as another source for PIR-relevant csv data
+* **[DONE]** Add OpenStreetMap as another source for PIR-relevant csv data
 * Allow uploading arbitrary csv files to watch (or print, listen)
 * Allow showing (instead of filtering by) PIR code of first column (for example, to refer to that code in further requests)
 * Add support for image files that are displayed like a slide show
