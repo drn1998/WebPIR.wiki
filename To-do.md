@@ -16,7 +16,7 @@ PIR Codes:
 
 * Verify that Eszett character ẞ is processed correctly
 * Allow different encoding "checkerboards" for different languages (the currently only one is adapted for German language)
-* Manage the encoding table via a config file
+* **[DONE]** Manage the encoding table via a config file
 * Profile (and perhaps optimize) the calculation of PIR, as this function might be run 100.000s of times and PHPs execution time is limited
 * Implement phonetic algorithms (with PIR codes on top) to allow searching without known spelling
 
@@ -38,3 +38,8 @@ In general:
 * Allow showing (instead of filtering by) PIR code of first column (for example, to refer to that code in further requests)
 * Add support for image files that are displayed like a slide show
 * **[DONE]** Check if the config file for the User-agent is set
+
+
+Nice to have:
+
+* Syntax highlighting (will require JS)
