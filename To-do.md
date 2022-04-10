@@ -30,11 +30,13 @@ Validation:
 In general:
 
 * The (semantically wrong, but HTML5-compliant) CSS text-scrolling should also be supported if the user explicitly asks for it
-* Add support for PDF, preformatted text and TTS audio files [**UPDATE** PDF support _kinda_ exists: Select Static HTML Page and create a PDF with a web browser supporting this feature]
+* Add support for PDF [**UPDATE** PDF support _kinda_ exists: Select Static HTML Page and create a PDF with a web browser supporting this feature]
+* Add support for preformatted text
+* Add support for ~~TTS audio files~~ SSML script **[DONE]**
 * Is GIF a necessary additional output format (for legacy devices or very simple browsers)?
 * Implement a cache for requests of the same script performed less than 30 min ago
 * **[DONE]** Add OpenStreetMap as another source for PIR-relevant csv data
-* Allow uploading arbitrary csv files to watch (or print, listen)
+* **[DONE for URLs]** Allow uploading arbitrary csv files to watch (or print, listen)
 * Allow showing (instead of filtering by) PIR code of first column (for example, to refer to that code in further requests)
 * Add support for image files that are displayed like a slide show
 * **[DONE]** Check if the config file for the User-agent is set
