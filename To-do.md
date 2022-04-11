@@ -36,7 +36,7 @@ In general:
 * Is GIF a necessary additional output format (for legacy devices or very simple browsers)?
 * Implement a cache for requests of the same script performed less than 30 min ago
 * **[DONE]** Add OpenStreetMap as another source for PIR-relevant csv data
-* **[DONE for URLs]** Allow uploading arbitrary csv files to watch (or print, listen)
+* **[DONE]** Allow uploading arbitrary csv files to watch (or print, listen)
 * Allow showing (instead of filtering by) PIR code of first column (for example, to refer to that code in further requests)
 * Add support for image files that are displayed like a slide show
 * **[DONE]** Check if the config file for the User-agent is set
