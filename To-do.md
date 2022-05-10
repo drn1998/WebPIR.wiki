@@ -11,8 +11,8 @@ Table Marquees:
 
 PIR Codes:
 
-* Verify that Eszett character ẞ is processed correctly
-* Allow different encoding "checkerboards" for different languages (the currently only one is adapted for German language)
+* ~Verify that Eszett character ẞ is processed correctly~
+* Allow different encoding "checkerboards" for different languages (the currently only one is adapted for German language) [This is solved particially as the encoding depends on a JSON file and is not hard-coded. However, the encoding algorithm is still optimized for german diacritics]
 * Profile (and perhaps optimize) the calculation of PIR, as this function might be run 100.000s of times and PHPs execution time is limited
 * Implement phonetic algorithms (with PIR codes on top) to allow searching without known spelling
 
