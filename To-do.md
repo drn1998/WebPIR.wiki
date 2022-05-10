@@ -20,7 +20,7 @@ PIR Codes:
 Validation:
 
 * Perform simple check if the SPARQL request is probably ! correct (nothing fancy, and false-positive is worse than false-negative in this case)
-* Handle error codes from the SPARQL endpoint and forward the report what error occured
+* ~Handle error codes from the SPARQL endpoint and forward the report what error occured~
 
 
 In general:
