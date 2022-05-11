@@ -27,11 +27,12 @@ In general:
 
 * The (semantically wrong, but HTML5-compliant) CSS text-scrolling should also be supported if the user explicitly asks for it
 * Add support for PDF
-* Add support for preformatted text
+* Add support for preformatted text [Ongoing]
 * Is GIF a necessary additional output format (for legacy devices or very simple browsers)?
 * Implement a cache for requests of the same script performed less than 30 min ago
 * Allow showing (instead of filtering by) PIR code of first column (for example, to refer to that code in further requests)
 * Add support for image files that are displayed like a slide show
+* Error message when opening request.php immediatly (without POST data)
 
 Nice to have:
 
